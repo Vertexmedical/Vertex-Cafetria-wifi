@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terms & Conditions</title>
+<style>
+  body { font-family: Arial; margin: 40px; background: #fff; color: #333; line-height: 1.6; }
+  h2 { color: #004aad; }
+  .btn { display: inline-block; background: #004aad; color: #fff; padding: 10px 20px; text-decoration: none; border-radius: 6px; margin-top: 20px; }
+  .btn:hover { background: #003b84; }
+</style>
+</head>
+<body>
+
+<h2>Vertex Pvt. Ltd. – Cafeteria Wi-Fi Terms & Conditions</h2>
+<p>By using this Wi-Fi, you agree to follow company policies and use the internet responsibly.</p>
+<ul>
+  <li>No illegal or harmful online activity.</li>
+  <li>Usage is for employees and authorized guests only.</li>
+  <li>Activity may be monitored for security.</li>
+  <li>Vertex Pvt. Ltd. is not responsible for data loss or misuse.</li>
+</ul>
+
+<p>For full details, contact IT Support.</p>
+
+<a href="https://www.google.com" class="btn">I Accept</a>
+
+</body>
+</html>
