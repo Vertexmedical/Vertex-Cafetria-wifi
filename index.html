@@ -3,24 +3,36 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Welcome to Vertex Cafeteria Wi-Fi</title>
+<title>Vertex Cafeteria Wi-Fi Access</title>
 <style>
-  body { font-family: Arial, sans-serif; text-align: center; background-color: #f7f9fc; margin-top: 60px; color: #333; }
-  h1 { color: #004aad; }
-  .card { background: white; padding: 25px; border-radius: 10px; width: 90%; max-width: 500px; margin: auto; box-shadow: 0 0 15px rgba(0,0,0,0.1); }
-  a.button { background: #004aad; color: white; padding: 10px 20px; border-radius: 6px; text-decoration: none; display: inline-block; margin-top: 15px; }
-  a.button:hover { background: #00357a; }
+  body { font-family: Arial; background: #f6f8fb; text-align: center; margin-top: 80px; color: #333; }
+  .card { background: white; padding: 30px; border-radius: 12px; width: 90%; max-width: 400px; margin: auto; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+  input { padding: 10px; width: 80%; border: 1px solid #ccc; border-radius: 6px; margin-bottom: 15px; }
+  button { background: #004aad; color: white; border: none; padding: 10px 20px; border-radius: 6px; cursor: pointer; }
+  button:hover { background: #003b84; }
 </style>
 </head>
 <body>
 
 <div class="card">
-  <h1>Welcome to Vertex Pvt. Ltd.</h1>
-  <h2>Cafeteria Wi-Fi Network</h2>
-  <p>Enjoy free internet access provided by Vertex Pvt. Ltd.</p>
-  <p>Please follow company policies and browse responsibly.</p>
-  <a href="https://www.google.com" class="button">Start Browsing</a>
+  <h2>Vertex Cafeteria Wi-Fi</h2>
+  <p>Enter the access password to continue:</p>
+  <input type="password" id="wifiPass" placeholder="Enter Wi-Fi Code">
+  <br>
+  <button onclick="checkPassword()">Continue</button>
+  <p id="msg" style="color:red; margin-top:10px;"></p>
 </div>
+
+<script>
+function checkPassword() {
+  var pass = document.getElementById("wifiPass").value;
+  if(pass === "Vertex@") {
+    window.location.href = "terms.html";
+  } else {
+    document.getElementById("msg").innerText = "Incorrect code. Please try again.";
+  }
+}
+</script>
 
 </body>
 </html>
